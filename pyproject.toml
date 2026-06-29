@@ -1,0 +1,15 @@
+[project]
+name = "genai-week1"
+version = "0.1.0"
+description = "Week 1 GenAI portfolio starter: tool use, semantic search, and a tiny RAG CLI"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40",
+    "numpy>=1.26",
+    "sentence-transformers>=3.0",
+    "chromadb>=0.5",
+    "python-dotenv>=1.0",
+]
+
+[tool.ruff]
+line-length = 100
